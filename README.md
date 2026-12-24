@@ -23,7 +23,6 @@ Hands-on Microsoft 365 administration and first-line IT support practice in a de
 | [Microsoft Teams Administration](labs/05-teams-administration.md) | 20–25 | Policies and access configured; some validation pending |
 | [SharePoint Administration](labs/06-sharepoint-administration.md) | 26–31 | Permissions, sharing, versioning and recovery; troubleshooting scenario |
 | [OneDrive Administration](labs/07-onedrive-administration.md) | 32–36 | Quota, sharing, recovery and handover; sync troubleshooting scenario |
-
 | [Intune Device Management](labs/08-intune-device-management.md) | 37–44 | Enrollment, compliance, configuration and app installation validated; remote uninstall failed, manual removal completed |
 | [Intune Update Management and Endpoint Security](labs/09-intune-endpoint-security.md) | 45–49 | Five policies created and reviewed, intentionally unassigned |
 | [Intune Helpdesk Troubleshooting and Remote Actions](labs/10-intune-helpdesk-troubleshooting.md) | 50–51 | Reporting and troubleshooting practised; remote restart verified |
