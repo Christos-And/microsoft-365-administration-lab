@@ -9,6 +9,7 @@ Hands-on Microsoft 365 administration and first-line IT support practice in a de
 - Shared mailbox: IT Support; distribution list: IT Staff.
 - Teams and SharePoint collaboration sites: IT Support Department and HR Department.
 - Separate administrator and employee browser sessions.
+- Microsoft Intune: dedicated Hyper-V Windows 11 evaluation VM (PC-03-INTUNE), Microsoft Entra joined and Intune managed; test-group-scoped enrollment and assignments.
 - All changes and tests are confined to the lab tenant.
 
 ## Lab documentation
@@ -23,7 +24,11 @@ Hands-on Microsoft 365 administration and first-line IT support practice in a de
 | [SharePoint Administration](labs/06-sharepoint-administration.md) | 26–31 | Permissions, sharing, versioning and recovery; troubleshooting scenario |
 | [OneDrive Administration](labs/07-onedrive-administration.md) | 32–36 | Quota, sharing, recovery and handover; sync troubleshooting scenario |
 
-**Training milestones:** 15 of 60 exercises (25%) reached December 16, 2026; 36 of 60 exercises (60%) covered by December 20, 2026. Some exercises are troubleshooting scenarios and some validation checks remain pending, as documented in the individual labs. Remaining training includes Intune, security, audit and Purview topics.
+| [Intune Device Management](labs/08-intune-device-management.md) | 37–44 | Enrollment, compliance, configuration and app installation validated; remote uninstall failed, manual removal completed |
+| [Intune Update Management and Endpoint Security](labs/09-intune-endpoint-security.md) | 45–49 | Five policies created and reviewed, intentionally unassigned |
+| [Intune Helpdesk Troubleshooting and Remote Actions](labs/10-intune-helpdesk-troubleshooting.md) | 50–51 | Reporting and troubleshooting practised; remote restart verified |
+
+**Training milestones:** 15 of 60 exercises (25%) reached December 16, 2026; 36 of 60 exercises (60%) covered by December 20, 2026; 51 of 60 exercises (85%) covered by December 25, 2026. Nine exercises remain. Progress reflects exercises covered, not a claim that every deployment or troubleshooting outcome succeeded. Some tasks are scenarios or configuration-only exercises; limitations are documented in the individual labs.
 
 ## Demonstrated skills
 
@@ -39,10 +44,15 @@ Hands-on Microsoft 365 administration and first-line IT support practice in a de
 - SharePoint administration: team sites, site permissions, external sharing, version history and recycle-bin recovery.
 - OneDrive administration: individual storage quotas, sharing and permission revocation, sync troubleshooting and file handover.
 
+- Intune enrollment, device inventory and sync; Windows compliance troubleshooting and Settings Catalog restrictions.
+- Microsoft Store application deployment and uninstall-failure investigation.
+- Windows Update rings, Defender Antivirus, Firewall, ASR policies and Windows security baselines (configuration and review).
+- Intune helpdesk reporting, policy assignments and remote device restart with verification.
+
 All screenshots are captures from the lab. Troubleshooting scenarios without live evidence are identified in the documentation. Addresses and sensitive identifiers are masked where appropriate. Screenshots of billing, passwords or authentication secrets are excluded. Test users and tickets are fictional; this is lab experience, not a claim of employment or a Microsoft 365 certification.
 
 ## References
 
-[Microsoft 365 administration](https://learn.microsoft.com/en-us/microsoft-365/admin/) · [Exchange Online](https://learn.microsoft.com/en-us/exchange/exchange-online)
+[Microsoft 365 administration](https://learn.microsoft.com/en-us/microsoft-365/admin/) · [Exchange Online](https://learn.microsoft.com/en-us/exchange/exchange-online) · [Microsoft Intune](https://learn.microsoft.com/en-us/intune/)
 
 Study time has not yet been confirmed; no estimated duration is represented as measured time.
