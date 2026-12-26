@@ -55,6 +55,20 @@ Hands-on Microsoft 365 administration and first-line IT support practice in a de
 - Sensitivity labeling, publishing, encrypted internal email and usage restrictions; external guest-access testing.
 - Audit and email-protection troubleshooting with unresolved results documented rather than reported as successes.
 
+## Microsoft 365 Administration Lab — Completion and Decommissioning
+
+- Training completed: 26 December 2026.
+- Lab decommissioned: 27 December 2026.
+- 60 practical exercises covered.
+- Final practice assessment: 92.5%.
+- Microsoft 365 Business Premium and Entra ID P2 trials cancelled.
+- Intune virtual machine safely decommissioned.
+- 32 GB of SSD storage reclaimed.
+- Separate Windows Server and Active Directory lab preserved.
+- GitHub documentation and screenshots verified.
+
+**Project status: Completed and decommissioned.**
+
 All screenshots are authentic captures from the lab; selected screenshots have been cropped or masked to protect personal and tenant identifiers. Troubleshooting scenarios without live evidence are identified in the documentation. Addresses and sensitive identifiers are masked where appropriate. Screenshots of billing, passwords or authentication secrets are excluded. Test users and tickets are fictional; this is lab experience, not a claim of employment or a Microsoft 365 certification.
 
 ## References
